@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48066589416",
+    "project_id": "study-sprint-42112",
+    "storage_bucket": "study-sprint-42112.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48066589416:android:9c831c5f752ccc20c14f5d",
+        "android_client_info": {
+          "package_name": "com.example.newsprint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkVuKMIpDqKEJuEAn6_nrF2xIsRh_R_sU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
